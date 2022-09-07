@@ -1,0 +1,53 @@
+# Adding features to simpPRU
+
+This is a Google Summer of Code 2022 project that builds upon the work done in GSoC 2021 to make programming the PRU easier for beginners with the aim of:
+1.  Add the python test suite to Github Actions
+2. Add status button for the current status of PRU's
+3. Add support for bitshift assignment operators and bitwise assignment and,or operators in arithmetic operators
+4. Add support for add, subtract, multiple, divide assignment operators
+5. Update the grammar so that return statements can be called anywhere in a function
+6. Improved error handling by adding column number for precise error location 
+7. Add support of compiler flags in simpPRU
+8. Add support for unary increment and decrement operators
+9. Add support for conditional operators
+10. Benchmarking the results of ring testing with simpPRU
+
+## Project Details
+* Name: Krishna Narayanan
+* Mentors: Vedant Paranjape, Archisman Dey, Pratim Ugale
+* Organization: BeagleBoard.org
+* Proposal Page: [Improvements to simpPRU on eLinux](https://elinux.org/BeagleBoard/GSoC/2022_Proposal/Adding_features_to_simpPRU)
+* Code: https://elinux.org/BeagleBoard/GSoC/2022_Proposal/Adding_features_to_simpPRU
+* Project Page: 
+* Progress log: https://forum.beagleboard.org/t/weekly-progress-report-adding-features-to-simppru/32347
+* Introductory Video: https://youtu.be/a_C_wTEzJJo
+
+This will make the overall language more robust and complete, which will help beginners learning to use the PRU or experienced users prototyping something on the PRU.
+* [Add the python test suite to Github Actions](https://github.com/Krishna-13-cyber/simpPRU/wiki#1-add-print-functions-and-flags-useful-for-debugging-and-running-automated-tests)
+* [Add support for add, subtract, multiple, divide assignment operators](https://github.com/Krishna-13-cyber/simpPRU/wiki#2-add-unit-tests-for-all-previously-implemented-features)
+* [Add status button for the current status of PRU's](https://github.com/Krishna-13-cyber/simpPRU/wiki#3-add-support-for-hexadecimal-ints-modulo-and-bitshift-operators-and-bitwise-operators-for-arithmetic-expressions)
+* [Add support for bitshift assignment operators and bitwise assignment and,or operators in arithmetic operators](https://github.com/Krishna-13-cyber/simpPRU/wiki#4-fix-for-control-statements-break--continue-can-now-only-be-called-inside-loops)
+* [Improved error handling by adding column number for precise error location](https://github.com/Krishna-13-cyber/simpPRU/wiki#5-add-the-more-flexible-new-for-loop)
+* [Add support of compiler flags in simpPRU](https://github.com/Krishna-13-cyber/simpPRU/wiki#6-add-support-for-a-charuint8-data-type-that-works-with-integers)
+* [Add support for conditional operators](https://github.com/Krishna-13-cyber/simpPRU/wiki#7-add-support-for-c-style-static-arrays)
+* [Add support for unary increment and decrement operators](https://github.com/Krishna-13-cyber/simpPRU/wiki#8-new-functions-for-sending-bools-chars-and-arrays-to-the-host-cpu-using-rpmsg)
+* [Return statements anywhere inside function](https://github.com/Krishna-13-cyber/simpPRU/wiki#9-add-support-for-calling-return-statements-anywhere-inside-functions)
+* [Things to be implemented in the future](https://github.com/Krishna-13-cyber/simpPRU/wiki#things-to-be-implemented-in-the-future)
+* [Conclusion](https://github.com/Krishna-13-cyber/simpPRU/wiki#conclusion)
+* [Resources](https://github.com/Krishna-13-cyber/simpPRU/wiki#resources)
+
+## What is the PRU?
+
+Texas Instruments’ Sitara AM335x and AM5729 processors are built of several CPUs, including two programmable real-time units (PRUs). These are 200MHz 32-bit microcontroller CPUs with a zero-depth pipeline and single-cycle access to a collection of pins and peripherals optimized for implementing software-defined peripherals. The PRUs don’t have pre-defined tasks in the system and are free from the Linux scheduler, so they are ideal for predictable low-latency tasks, a must-have feature for building quadcopters, 3D printers and balancing robots, just to name a few.
+
+## What is simpPRU?
+
+Developed during GSoC 2020, simpPRU is an intuitive, statically typed and compiled language that transpiles down to PRU C and is then compiled using pru-gcc. It aims to make programming the PRU easier and more beginner friendly by including PRU specific features and offering a one command workflow.
+
+## Brief Overview of Technical Stack of simpPRU
+
+    simpPRU uses flex to generate the lexer and bison to generate the parser.
+    A custom code printer was written to convert the generated AST into PRU C, which is compiled into machine code by pru-gcc.
+    For communication between the PRU and the host CPU, functions are provided to send and receive messages through rpmsg.
+    It exposes access to the GPIO pins of the device by providing digital_write and digital_read functions.
+
