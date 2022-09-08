@@ -20,7 +20,7 @@ This will make the overall language more robust and complete, which will help be
 * Organization: BeagleBoard.org
 * Proposal Page: [Improvements to simpPRU on eLinux](https://elinux.org/BeagleBoard/GSoC/2022_Proposal/Adding_features_to_simpPRU)
 * Code: https://elinux.org/BeagleBoard/GSoC/2022_Proposal/Adding_features_to_simpPRU
-* Project Page: 
+* Project Page: https://summerofcode.withgoogle.com/programs/2022/projects/atWuie8j
 * Progress log: https://forum.beagleboard.org/t/weekly-progress-report-adding-features-to-simppru/32347
 * Introductory Video: https://youtu.be/a_C_wTEzJJo
 
@@ -58,70 +58,87 @@ Developed during GSoC 2020, simpPRU is an intuitive, statically typed and compil
 
 ## Contributions
 This is the list of contributions according to the pull requests I have sent:
-
 ### 1. [Add the exit codes to python testsuite](https://github.com/VedantParanjape/simpPRU/pull/38)
 Merged
 #### Things Added
-* The python testsuite had been added to Github Actions by Vedant Paranjape with updation in the build process.
-* The problem which occured was that even if there were failing testcases the build gets passed.
-* To show the failing testcases, exit codes were added to the python testscript which results in fail of build if there is some bug/errors in a given testcase.
-
+* To show the failing testcases, exit codes were added to the python test script which results in fail of build if there is some bug/errors in a given testcase.
+#### Comments
+* The python testsuite had been added to GitHub Actions by Vedant Paranjape with updation in the build process.
+* The problem which occurred was even if there were failing testcases the build gets passed,therefore a exit code was needed to depict the failing testcases.
 ### 2. [Add status button for the current status of PRU's](https://github.com/VedantParanjape/simpPRU/pull/37)
-Pull Request is open 
-
+Pull Request is open as of Sept 8,2022
 #### Things Added
-* This is an auto toggle button which shows the status of PRU whether running or offline.
-* The 
-
+* This is an auto toggle button which shows the status of PRU's whether they are running or offline.
+#### Comments
+* This is a button which just displays the status of the PRU's and it does not need a manual click or interference.
+* The green and red highlights show whether the PRU's are on or off respectively.
+#### Sneak peak of console
+ ![PRU-STATUS](https://github.com/Krishna-13-cyber/simpPRU/blob/pru-status/docs/usage/images/pru_status.png)
 ### 3. [Add support for add, subtract, multiple, divide assignment operators](https://github.com/VedantParanjape/simpPRU/pull/42)
-Pull Request is open 
-
+Pull Request is open as of Sept 8,2022
 #### Things Added
-
-### 4. [Add support for bitshift assignment operators and bitwise assignment and,or operators in arithmetic operators](https://github.com/VedantParanjape/simpPRU/pull/47)
-Pull Request is open 
-
+* This adds support for add, subtract, multiple, divide assignment operators in simpPRU making it further comfortable for users for easier programming.
+#### Comments
+* These are really useful in looping structures and storing values after some calculations.
+### 4. [Add support for bitshift assignment operators and bitwise assignment AND,OR operators](https://github.com/VedantParanjape/simpPRU/pull/47)
+Pull Request is open as of Sept 8,2022
 #### Things Added
-
+* This adds support for bitshift assignment operators and bitwise assignment and,or operators in simpPRU making it further comfortable for users for easier programming.
+#### Comments
+* These are really useful in looping structures and storing values after some calculations.
 ### 5. [Improved error handling by adding column number for precise error location](https://github.com/VedantParanjape/simpPRU/pull/48)
-Pull Request is open 
-
+Pull Request is open as of Sept 8,2022
 #### Things Added
-
+* This improves error handling by providing column number of the error location for precise error detection.
+* The error message is displayed in the standard console if there is an error found.
 ### 6. [Add support of compiler flags in simpPRU](https://github.com/VedantParanjape/simpPRU/pull/44)
-Pull Request is open 
-
+Pull Request is open as of Sept 8,2022
 #### Things Added
-*
-*
-
+* The support for compiler flags has been added in simpPRU, currently support for -O1,-O2,-O3 has been inducted into simpPRU.
 ### 7. [Add support for conditional operators](https://github.com/VedantParanjape/simpPRU/pull/50)
-Pull Request is open 
-
+Pull Request is open as of Sept 8,2022
 #### Things Added
-
+* The support for conditional operators has been added in simpPRU.
+#### Comments
+* The conditional operators comes into picture when there is a single condition and happening is either of the true or false block.
 ### 8. [Add support for unary increment and decrement operators](https://github.com/VedantParanjape/simpPRU/pull/49)
-Pull Request is open 
-
+Pull Request is open as of Sept 8,2022
 #### Things Added
-
+* This adds the support of unary increment and decrement operators in simpPRU making it further comfortable for users for easier programming.
+#### Comments
+* These are really useful in looping structures and especially as counters.
 ### 9. [Add support for return statements anywhere inside function](https://github.com/VedantParanjape/simpPRU/pull/45)
-Pull Request is open 
-### 10. [Add simpPRU documentation in beagleboard docs](https://git.beagleboard.org/docs/docs.beagleboard.io/-/commit/29f255962f106a8cbebd90a629db3a03ec485459)
-Pull Request is open
+Pull Request is open as of Sept 8,2022
+#### Things Added
+* This adds the support in which the return statements can be called anywhere inside the function body.
+#### Comments
+* Previously before the revision of return statements, these were just called at the end of function and not anywhere else.
+* With this revision of support for return statements, it cannot be called anywhere outside the function body and only inside the function body.
+* Multiple return statements can be added inside conditional block and looping structures.
+### 10. [Add simpPRU documentation in BeagleBoard docs](https://git.beagleboard.org/docs/docs.beagleboard.io/-/commit/29f255962f106a8cbebd90a629db3a03ec485459)
+Pull Request is open as of Sept 8,2022
+#### Things Added
+* This adds the simpPRU Documenatation to the Official Beagleboard Documentation.
 ### 11. [Resolved a minor design bug in lexer for hexadecimal calculations](https://github.com/VedantParanjape/simpPRU/pull/43)
-Pull Request is open
+Merged
+#### Things Added
+* This was a minor fix for the hexadecimal computations in which we have replaced strtol() function with strtoll() as long long int strtoll() gives an edge over long int strtol() as it gives range of -2^63 to 2^63 – 1 over -2^31 to 2^31 – 1.
+#### Comments
+* Before this revision the testcases for hexadecimal computations were failing with an overflow and shows different output for arm and x86.
 ### 12. [Add support for quit-button feature in the simppru-console](https://github.com/VedantParanjape/simpPRU/pull/53)
-Pull Request is open
+Pull Request is open as of Sept 8,2022
 #### Things Added 
+* This is a quit button feature which has been added in the simppru-console for exiting the console.
+#### Comments
+* Previously for exiting the console (control + C) was being used, this can be a good alternative for it.
 
 ## Conclusion
 
 All the goals that were originally proposed have been completed to the best of my abilities (although some have not been merged yet). I have specified some things that can be improved in comments under my contributions topic, and some things that can be implemented in the future in the previous topic. I will be working on those things in the coming weeks to make simpPRU into a more complete platform.
 
-I am extremely grateful to my mentors Vedant, Archisman and Pratim for their constant help and support in the last two months,many thanks to Vedant (creater and maintainer of simpPRU) for providing help and reviewing the code even in his busy schedule,special thanks to Shreyas for guiding me during the initial weeks of pre-GSoC period with hardware and Deepak too for helping me with all the logistics.The journey has been quite full of learning and experience.I thank all the Beagleboard members for giving me this great oppurtunity to work with such an evergreen and interesting project.Finally thanking our org-admins Cathy and Jason for assisting us throughtout the GSoC period with all the logistics and help we needed.
+I am extremely grateful to my mentors Vedant, Archisman and Pratim for their constant help and support in the last two months,many thanks to Vedant (creater and maintainer of simpPRU) for providing help and reviewing the code even in his busy schedule,special thanks to Shreyas for guiding me during the initial weeks of pre-GSoC period with hardware and Deepak too for helping me with all the logistics.The journey has been quite full of learning and experience.I thank all the Beagleboard.Org members for giving me this great opportunity to work with such an evergreen and interesting community.Finally thanking our org-admins Cathy and Jason for assisting us throughout the GSoC period with all the logistics and help we needed.
 
-I am also thankful to Google for providing me the oppurtunity to work on this project during the summer, which helped me learn a lot and will also surely help in my career in the future.
+I am also thankful to Google for providing me the opportunity to work on this project during the summer, which helped me learn a lot and will also surely help in my career in the future.
 
 ## Resources
 
