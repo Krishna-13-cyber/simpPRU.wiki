@@ -41,8 +41,6 @@ This will make the overall language more robust and complete, which will help be
     * [Add simpPRU documentation in beagleboard docs](https://github.com/Krishna-13-cyber/simpPRU/wiki#10-add-simpPRU-documentation-to-beagleboard-docs) 
     * [Resolved a minor design bug in lexer for hexadecimal calculations](https://github.com/Krishna-13-cyber/simpPRU/wiki#11-resolve-a) 
     * [Add support for quit-button feature in the simppru-console](https://github.com/Krishna-13-cyber/simpPRU/wiki#12-add-quit-button-feature-to-exit-console)
-* [Things to be implemented in the future](https://github.com/Krishna-13-cyber/simpPRU/
-wiki#things-to-be-implemented-in-the-future)
 * [Conclusion](https://github.com/Krishna-13-cyber/simpPRU/wiki#conclusion)
 * [Resources](https://github.com/Krishna-13-cyber/simpPRU/wiki#resources)
 
@@ -105,13 +103,6 @@ Pull Request is open
 Pull Request is open 
 
 #### Things Added
-
-## Things to be implemented in the future
-
-Apart from things mentioned in comments under my contributions, there are a few things that would be nice to haves and things I would like to implement after GSoC:
-- ability to use extra compiler flags while calling simppru, these flags get added while calling pru-gcc, helpful for setting optisation flags for example
-- support for using PWM using eCAP module: analog_write() and analog_read() functions
-- indicator for PRU on/off state in simppru-console - [Issue #24](https://github.com/VedantParanjape/simpPRU/issues/24)
 
 ## Conclusion
 
