@@ -39,7 +39,7 @@ This will make the overall language more robust and complete, which will help be
     * [Add support for unary increment and decrement operators](https://github.com/Krishna-13-cyber/simpPRU/wiki#8-add-support-for-unary-increment-and-decrement-operators)
     * [Add support for return statements anywhere inside function](https://github.com/Krishna-13-cyber/simpPRU/wiki#9-add-support-for-calling-return-statements-anywhere-inside-functions)
     * [Add simpPRU documentation in beagleboard docs](https://github.com/Krishna-13-cyber/simpPRU/wiki#10-add-simpPRU-documentation-to-beagleboard-docs) 
-    * [Resolved a minor design bug in lexer for hexadecimal calculations](https://github.com/Krishna-13-cyber/simpPRU/wiki#11-resolve-a) 
+    * [Resolved a minor design bug in lexer for hexadecimal calculations](https://github.com/Krishna-13-cyber/simpPRU/wiki#11-resolve-a-design-bug) 
     * [Add support for quit-button feature in the simppru-console](https://github.com/Krishna-13-cyber/simpPRU/wiki#12-add-quit-button-feature-to-exit-console)
 * [Conclusion](https://github.com/Krishna-13-cyber/simpPRU/wiki#conclusion)
 * [Resources](https://github.com/Krishna-13-cyber/simpPRU/wiki#resources)
