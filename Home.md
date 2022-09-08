@@ -59,49 +59,54 @@ Developed during GSoC 2020, simpPRU is an intuitive, statically typed and compil
 ## Contributions
 This is the list of contributions according to the pull requests I have sent:
 
-### 1. [Add the exit codes to python testsuite]()
+### 1. [Add the exit codes to python testsuite](https://github.com/VedantParanjape/simpPRU/pull/38)
 Merged
 
 #### Things Added
 
-### 2. [Add status button for the current status of PRU's](https://github.com/VedantParanjape/simpPRU/pull/13)
+### 2. [Add status button for the current status of PRU's](https://github.com/VedantParanjape/simpPRU/pull/37)
 Pull Request is open 
 
 #### Things Added
 
-### 3. [Add support for add, subtract, multiple, divide assignment operators](https://github.com/VedantParanjape/simpPRU/pull/15)
+### 3. [Add support for add, subtract, multiple, divide assignment operators](https://github.com/VedantParanjape/simpPRU/pull/42)
 Pull Request is open 
 
 #### Things Added
 
-### 4. [Add support for bitshift assignment operators and bitwise assignment and,or operators in arithmetic operators]()
+### 4. [Add support for bitshift assignment operators and bitwise assignment and,or operators in arithmetic operators](https://github.com/VedantParanjape/simpPRU/pull/47)
 Pull Request is open 
 
 #### Things Added
 
-### 5. [Improved error handling by adding column number for precise error location]()
+### 5. [Improved error handling by adding column number for precise error location](https://github.com/VedantParanjape/simpPRU/pull/48)
 Pull Request is open 
 #### Things Added
 
-### 6. [Add support of compiler flags in simpPRU]()
-Pull Request is open 
-
-#### Things Added
-
-
-### 7. [Add support for conditional operatorsAdd support for conditional operators]()
+### 6. [Add support of compiler flags in simpPRU](https://github.com/VedantParanjape/simpPRU/pull/44)
 Pull Request is open 
 
 #### Things Added
 
-### 8. [Add support for unary increment and decrement operators]()
+
+### 7. [Add support for conditional operators](https://github.com/VedantParanjape/simpPRU/pull/50)
 Pull Request is open 
 
 #### Things Added
 
-### 9. [Add support for return statements anywhere inside function]()
+### 8. [Add support for unary increment and decrement operators](https://github.com/VedantParanjape/simpPRU/pull/49)
 Pull Request is open 
 
+#### Things Added
+
+### 9. [Add support for return statements anywhere inside function](https://github.com/VedantParanjape/simpPRU/pull/45)
+Pull Request is open 
+### 10. [Add simpPRU documentation in beagleboard docs](https://git.beagleboard.org/docs/docs.beagleboard.io/-/commit/29f255962f106a8cbebd90a629db3a03ec485459)
+Pull Request is open
+### 11. [Resolved a minor design bug in lexer for hexadecimal calculations](https://github.com/VedantParanjape/simpPRU/pull/43)
+Pull Request is open
+### 12. [Add support for quit-button feature in the simppru-console](https://github.com/VedantParanjape/simpPRU/pull/53)
+Pull Request is open
 #### Things Added
 
 ## Conclusion
