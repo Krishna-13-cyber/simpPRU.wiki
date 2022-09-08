@@ -61,13 +61,17 @@ This is the list of contributions according to the pull requests I have sent:
 
 ### 1. [Add the exit codes to python testsuite](https://github.com/VedantParanjape/simpPRU/pull/38)
 Merged
-
 #### Things Added
+* The python testsuite had been added to Github Actions by Vedant Paranjape with updation in the build process.
+* The problem which occured was that even if there were failing testcases the build gets passed.
+* To show the failing testcases, exit codes were added to the python testscript which results in fail of build if there is some bug/errors in a given testcase.
 
 ### 2. [Add status button for the current status of PRU's](https://github.com/VedantParanjape/simpPRU/pull/37)
 Pull Request is open 
 
 #### Things Added
+* This is an auto toggle button which shows the status of PRU whether running or offline.
+* The 
 
 ### 3. [Add support for add, subtract, multiple, divide assignment operators](https://github.com/VedantParanjape/simpPRU/pull/42)
 Pull Request is open 
@@ -81,13 +85,15 @@ Pull Request is open
 
 ### 5. [Improved error handling by adding column number for precise error location](https://github.com/VedantParanjape/simpPRU/pull/48)
 Pull Request is open 
+
 #### Things Added
 
 ### 6. [Add support of compiler flags in simpPRU](https://github.com/VedantParanjape/simpPRU/pull/44)
 Pull Request is open 
 
 #### Things Added
-
+*
+*
 
 ### 7. [Add support for conditional operators](https://github.com/VedantParanjape/simpPRU/pull/50)
 Pull Request is open 
@@ -107,7 +113,7 @@ Pull Request is open
 Pull Request is open
 ### 12. [Add support for quit-button feature in the simppru-console](https://github.com/VedantParanjape/simpPRU/pull/53)
 Pull Request is open
-#### Things Added
+#### Things Added 
 
 ## Conclusion
 
