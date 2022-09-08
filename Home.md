@@ -19,7 +19,7 @@ This will make the overall language more robust and complete, which will help be
 * Mentors: Vedant Paranjape, Archisman Dey, Pratim Ugale
 * Organization: BeagleBoard.org
 * Proposal Page: [Improvements to simpPRU on eLinux](https://elinux.org/BeagleBoard/GSoC/2022_Proposal/Adding_features_to_simpPRU)
-* Code: https://elinux.org/BeagleBoard/GSoC/2022_Proposal/Adding_features_to_simpPRU
+* Code: https://github.com/VedantParanjape/simpPRU/pulls
 * Project Page: https://summerofcode.withgoogle.com/programs/2022/projects/atWuie8j
 * Progress log: https://forum.beagleboard.org/t/weekly-progress-report-adding-features-to-simppru/32347
 * Introductory Video: https://youtu.be/a_C_wTEzJJo
@@ -83,7 +83,7 @@ Pull Request is open as of Sept 8,2022
 ### 4. [Add support for bitshift assignment operators and bitwise assignment AND,OR operators](https://github.com/VedantParanjape/simpPRU/pull/47)
 Pull Request is open as of Sept 8,2022
 #### Things Added
-* This adds support for bitshift assignment operators and bitwise assignment and,or operators in simpPRU making it further comfortable for users for easier programming.
+* This adds support for bitshift assignment operators and bitwise assignment AND,OR operators in simpPRU making it further comfortable for users for easier programming.
 #### Comments
 * These are really useful in looping structures and storing values after some calculations.
 ### 5. [Improved error handling by adding column number for precise error location](https://github.com/VedantParanjape/simpPRU/pull/48)
@@ -131,10 +131,10 @@ Pull Request is open as of Sept 8,2022
 * This is a quit button feature which has been added in the simppru-console for exiting the console.
 #### Comments
 * Previously for exiting the console (control + C) was being used, this can be a good alternative for it.
-
+* This needs some more testing and will be updated soon.
 ## Conclusion
 
-All the goals that were originally proposed have been completed to the best of my abilities (although some have not been merged yet). I have specified some things that can be improved in comments under my contributions topic, and some things that can be implemented in the future in the previous topic. I will be working on those things in the coming weeks to make simpPRU into a more complete platform.
+All the goals that were originally proposed have been completed to the best of my abilities (many of them have not been merged yet).I will be working on improving these things after suggestion in the upcoming weeks to make simpPRU into a more complete platform.
 
 I am extremely grateful to my mentors Vedant, Archisman and Pratim for their constant help and support in the last two months,many thanks to Vedant (creater and maintainer of simpPRU) for providing help and reviewing the code even in his busy schedule,special thanks to Shreyas for guiding me during the initial weeks of pre-GSoC period with hardware and Deepak too for helping me with all the logistics.The journey has been quite full of learning and experience.I thank all the Beagleboard.Org members for giving me this great opportunity to work with such an evergreen and interesting community.Finally thanking our org-admins Cathy and Jason for assisting us throughout the GSoC period with all the logistics and help we needed.
 
