@@ -32,7 +32,7 @@ This will make the overall language more robust and complete, which will help be
     * [Add the exit codes to python testsuite](https://github.com/Krishna-13-cyber/simpPRU/wiki#1-add-the-exit-codes-to-python-testsuite)
     * [Add auto toggle status button for the current status of PRU](https://github.com/Krishna-13-cyber/simpPRU/wiki#2-add-auto-toggle-status-button-for-the-current-status-of-PRU)
     * [Add support for add subtract multiple and divide assignment operators](https://github.com/Krishna-13-cyber/simpPRU/wiki#3-add-support-for-add-subtract-multiple-divide-and-assignment-operators)
-    * [Add support for bitshift assignment operators and bitwise assignment AND,OR operators](https://github.com/Krishna-13-cyber/simpPRU/wiki#4)
+    * [Add support for bitshift assignment operators and bitwise assignment AND OR operators](https://github.com/Krishna-13-cyber/simpPRU/wiki#4-add-support-for-bitwise-assignment-operators-and-bitwise-assignment-AND-OR-operators)
     * [Improved error handling by adding column number for precise error location](https://github.com/Krishna-13-cyber/simpPRU/wiki#5-improved-error-handling-by-adding-column-number-for-precise-error-location)
     * [Add support of compiler flags in simpPRU](https://github.com/Krishna-13-cyber/simpPRU/wiki#6-add-support-of-compiler-flags-in-simpPRU)
     * [Add support for conditional operators](https://github.com/Krishna-13-cyber/simpPRU/wiki#7-add-support-for-conditional-operators)
@@ -65,7 +65,7 @@ Merged
 #### Comments
 * The python testsuite had been added to GitHub Actions by Vedant Paranjape with updation in the build process.
 * The problem which occurred was even if there were failing testcases the build gets passed,therefore a exit code was needed to depict the failing testcases.
-### 2. [Add status button for the current status of PRU's](https://github.com/VedantParanjape/simpPRU/pull/37)
+### 2. [Add auto toggle status button for the current status of PRU](https://github.com/VedantParanjape/simpPRU/pull/37)
 Pull Request is open as of Sept 8,2022
 #### Things Added
 * This is an auto toggle button which shows the status of PRU's whether they are running or offline.
@@ -74,13 +74,13 @@ Pull Request is open as of Sept 8,2022
 * The green and red highlights show whether the PRU's are on or off respectively.
 #### Sneak peak of console
  ![PRU-STATUS](https://github.com/Krishna-13-cyber/simpPRU/blob/pru-status/docs/usage/images/pru_status.png)
-### 3. [Add support for add, subtract, multiple, divide assignment operators](https://github.com/VedantParanjape/simpPRU/pull/42)
+### 3. [Add support for add subtract multiple and divide assignment operators](https://github.com/VedantParanjape/simpPRU/pull/42)
 Pull Request is open as of Sept 8,2022
 #### Things Added
 * This adds support for add, subtract, multiple, divide assignment operators in simpPRU making it further comfortable for users for easier programming.
 #### Comments
 * These are really useful in looping structures and storing values after some calculations.
-### 4. [Add support for bitshift assignment operators and bitwise assignment AND,OR operators](https://github.com/VedantParanjape/simpPRU/pull/47)
+### 4. [Add support for bitshift assignment operators and bitwise assignment AND OR operators](https://github.com/VedantParanjape/simpPRU/pull/47)
 Pull Request is open as of Sept 8,2022
 #### Things Added
 * This adds support for bitshift assignment operators and bitwise assignment AND,OR operators in simpPRU making it further comfortable for users for easier programming.
