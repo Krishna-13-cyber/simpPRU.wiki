@@ -12,6 +12,8 @@ This is a Google Summer of Code 2022 project that builds upon the work done in G
 9. Add support for conditional operators
 10. Benchmarking the results of ring testing with simpPRU
 
+This will make the overall language more robust and complete, which will help beginners learning to use the PRU or experienced users prototyping something on the PRU.
+
 ## Project Details
 * Name: Krishna Narayanan
 * Mentors: Vedant Paranjape, Archisman Dey, Pratim Ugale
@@ -22,32 +24,104 @@ This is a Google Summer of Code 2022 project that builds upon the work done in G
 * Progress log: https://forum.beagleboard.org/t/weekly-progress-report-adding-features-to-simppru/32347
 * Introductory Video: https://youtu.be/a_C_wTEzJJo
 
-This will make the overall language more robust and complete, which will help beginners learning to use the PRU or experienced users prototyping something on the PRU.
-* [Add the python test suite to Github Actions](https://github.com/Krishna-13-cyber/simpPRU/wiki#1-add-print-functions-and-flags-useful-for-debugging-and-running-automated-tests)
-* [Add support for add, subtract, multiple, divide assignment operators](https://github.com/Krishna-13-cyber/simpPRU/wiki#2-add-unit-tests-for-all-previously-implemented-features)
-* [Add status button for the current status of PRU's](https://github.com/Krishna-13-cyber/simpPRU/wiki#3-add-support-for-hexadecimal-ints-modulo-and-bitshift-operators-and-bitwise-operators-for-arithmetic-expressions)
-* [Add support for bitshift assignment operators and bitwise assignment and,or operators in arithmetic operators](https://github.com/Krishna-13-cyber/simpPRU/wiki#4-fix-for-control-statements-break--continue-can-now-only-be-called-inside-loops)
-* [Improved error handling by adding column number for precise error location](https://github.com/Krishna-13-cyber/simpPRU/wiki#5-add-the-more-flexible-new-for-loop)
-* [Add support of compiler flags in simpPRU](https://github.com/Krishna-13-cyber/simpPRU/wiki#6-add-support-for-a-charuint8-data-type-that-works-with-integers)
-* [Add support for conditional operators](https://github.com/Krishna-13-cyber/simpPRU/wiki#7-add-support-for-c-style-static-arrays)
-* [Add support for unary increment and decrement operators](https://github.com/Krishna-13-cyber/simpPRU/wiki#8-new-functions-for-sending-bools-chars-and-arrays-to-the-host-cpu-using-rpmsg)
-* [Return statements anywhere inside function](https://github.com/Krishna-13-cyber/simpPRU/wiki#9-add-support-for-calling-return-statements-anywhere-inside-functions)
-* [Things to be implemented in the future](https://github.com/Krishna-13-cyber/simpPRU/wiki#things-to-be-implemented-in-the-future)
+## Table of Contents
+* [What is the PRU?](https://github.com/Krishna-13-cyber/simpPRU/wiki#what-is-the-pru)
+* [What is simpPRU?](https://github.com/Krishna-13-cyber/simpPRU/wiki#what-is-simppru)
+* [Brief Overview of Technical Stack of simpPRU](https://github.com/Krishna-13-cyber/simpPRU/wiki#brief-overview-of-technical-stack-of-simppru)
+* [Contributions](https://github.com/Krishna-13-cyber/simpPRU/wiki#brief-overview-of-technical-stack-of-simppru)
+    * [Add the exit codes to python testsuite](https://github.com/Krishna-13-cyber/simpPRU/wiki#1-add-exit-codes-to-python-testsuite-for-failure-of-testcases)
+    * [Add status button for the current status of PRU's](https://github.com/Krishna-13-cyber/simpPRU/wiki#2-add-auto-toggle-status-button-for-knowing-the-status-of-PRU's)
+    * [Add support for add, subtract, multiple, divide assignment operators](https://github.com/Krishna-13-cyber/simpPRU/wiki#3-add-unit-tests-for-all-previously-implemented-features)
+    * [Add support for bitshift assignment operators and bitwise assignment and,or operators in arithmetic operators](https://github.com/Krishna-13-cyber/simpPRU/wiki#4-fix-for-control-statements-break--continue-can-now-only-be-called-inside-loops)
+    * [Improved error handling by adding column number for precise error location](https://github.com/Krishna-13-cyber/simpPRU/wiki#5-add-the-column-number-for-precise-error-location)
+    * [Add support of compiler flags in simpPRU](https://github.com/Krishna-13-cyber/simpPRU/wiki#6-add-support-for-compiler-flags)
+    * [Add support for conditional operators](https://github.com/Krishna-13-cyber/simpPRU/wiki#7-add-support-for-conditional-operators)
+    * [Add support for unary increment and decrement operators](https://github.com/Krishna-13-cyber/simpPRU/wiki#8-add-support-for-unary-increment-and-decrement-operators)
+    * [Add support for return statements anywhere inside function](https://github.com/Krishna-13-cyber/simpPRU/wiki#9-add-support-for-calling-return-statements-anywhere-inside-functions)
+    * [Add simpPRU documentation in beagleboard docs](https://github.com/Krishna-13-cyber/simpPRU/wiki#10-add-simpPRU-documentation-to-beagleboard-docs) 
+    * [Resolved a minor design bug in lexer for hexadecimal calculations](https://github.com/Krishna-13-cyber/simpPRU/wiki#11-resolve-a) 
+    * [Add support for quit-button feature in the simppru-console](https://github.com/Krishna-13-cyber/simpPRU/wiki#12-add-quit-button-feature-to-exit-console)
+* [Things to be implemented in the future](https://github.com/Krishna-13-cyber/simpPRU/
+wiki#things-to-be-implemented-in-the-future)
 * [Conclusion](https://github.com/Krishna-13-cyber/simpPRU/wiki#conclusion)
 * [Resources](https://github.com/Krishna-13-cyber/simpPRU/wiki#resources)
 
 ## What is the PRU?
-
 Texas Instruments’ Sitara AM335x and AM5729 processors are built of several CPUs, including two programmable real-time units (PRUs). These are 200MHz 32-bit microcontroller CPUs with a zero-depth pipeline and single-cycle access to a collection of pins and peripherals optimized for implementing software-defined peripherals. The PRUs don’t have pre-defined tasks in the system and are free from the Linux scheduler, so they are ideal for predictable low-latency tasks, a must-have feature for building quadcopters, 3D printers and balancing robots, just to name a few.
 
 ## What is simpPRU?
-
 Developed during GSoC 2020, simpPRU is an intuitive, statically typed and compiled language that transpiles down to PRU C and is then compiled using pru-gcc. It aims to make programming the PRU easier and more beginner friendly by including PRU specific features and offering a one command workflow.
 
 ## Brief Overview of Technical Stack of simpPRU
+* simpPRU uses flex to generate the lexer and bison to generate the parser.
+* A custom code printer was written to convert the generated AST into PRU C, which is compiled into machine code by pru-gcc.
+* For communication between the PRU and the host CPU, functions are provided to send and receive messages through rpmsg.
+* It exposes access to the GPIO pins of the device by providing digital_write and digital_read functions.
 
-    simpPRU uses flex to generate the lexer and bison to generate the parser.
-    A custom code printer was written to convert the generated AST into PRU C, which is compiled into machine code by pru-gcc.
-    For communication between the PRU and the host CPU, functions are provided to send and receive messages through rpmsg.
-    It exposes access to the GPIO pins of the device by providing digital_write and digital_read functions.
+## Contributions
+This is the list of contributions according to the pull requests I have sent:
 
+### 1. [Add the exit codes to python testsuite]()
+Merged
+
+#### Things Added
+
+### 2. [Add status button for the current status of PRU's](https://github.com/VedantParanjape/simpPRU/pull/13)
+Pull Request is open 
+
+#### Things Added
+
+### 3. [Add support for add, subtract, multiple, divide assignment operators](https://github.com/VedantParanjape/simpPRU/pull/15)
+Pull Request is open 
+
+#### Things Added
+
+### 4. [Add support for bitshift assignment operators and bitwise assignment and,or operators in arithmetic operators]()
+Pull Request is open 
+
+#### Things Added
+
+### 5. [Improved error handling by adding column number for precise error location]()
+Pull Request is open 
+#### Things Added
+
+### 6. [Add support of compiler flags in simpPRU]()
+Pull Request is open 
+
+#### Things Added
+
+
+### 7. [Add support for conditional operatorsAdd support for conditional operators]()
+Pull Request is open 
+
+#### Things Added
+
+### 8. [Add support for unary increment and decrement operators]()
+Pull Request is open 
+
+#### Things Added
+
+### 9. [Add support for return statements anywhere inside function]()
+Pull Request is open 
+
+#### Things Added
+
+## Things to be implemented in the future
+
+Apart from things mentioned in comments under my contributions, there are a few things that would be nice to haves and things I would like to implement after GSoC:
+- ability to use extra compiler flags while calling simppru, these flags get added while calling pru-gcc, helpful for setting optisation flags for example
+- support for using PWM using eCAP module: analog_write() and analog_read() functions
+- indicator for PRU on/off state in simppru-console - [Issue #24](https://github.com/VedantParanjape/simpPRU/issues/24)
+
+## Conclusion
+
+All the goals that were originally proposed have been completed to the best of my abilities (although some have not been merged yet). I have specified some things that can be improved in comments under my contributions topic, and some things that can be implemented in the future in the previous topic. I will be working on those things in the coming weeks to make simpPRU into a more complete platform.
+
+I am extremely grateful to my mentors Vedant, Archisman and Pratim for their constant help and support in the last two months,many thanks to Vedant (creater and maintainer of simpPRU) for providing help and reviewing the code even in his busy schedule,special thanks to Shreyas for guiding me during the initial weeks of pre-GSoC period with hardware and Deepak too for helping me with all the logistics.The journey has been quite full of learning and experience.I thank all the Beagleboard members for giving me this great oppurtunity to work with such an evergreen and interesting project.Finally thanking our org-admins Cathy and Jason for assisting us throughtout the GSoC period with all the logistics and help we needed.
+
+I am also thankful to Google for providing me the oppurtunity to work on this project during the summer, which helped me learn a lot and will also surely help in my career in the future.
+
+## Resources
+
+* Share internet between laptop and BeagleBoards: <https://gist.github.com/pdp7/d2711b5ff1fbb000240bd8337b859412>
+* Tutorial for writing a simple compiler from scratch: [Writing a simple compiler on my own](https://steemit.com/utopian-io/@drifter1/writing-a-simple-compiler-on-my-own-generating-code-for-assignments-part-1)
