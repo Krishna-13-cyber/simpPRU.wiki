@@ -30,10 +30,10 @@ This will make the overall language more robust and complete, which will help be
 * [Brief Overview of Technical Stack of simpPRU](https://github.com/Krishna-13-cyber/simpPRU/wiki#brief-overview-of-technical-stack-of-simppru)
 * [Contributions](https://github.com/Krishna-13-cyber/simpPRU/wiki#brief-overview-of-technical-stack-of-simppru)
     * [Add the exit codes to python testsuite](https://github.com/Krishna-13-cyber/simpPRU/wiki#1-add-the-exit-codes-to-python-testsuite)
-    * [Add auto toggle status button for the current status of PRU's](https://github.com/Krishna-13-cyber/simpPRU/wiki#2-add-auto-toggle-status-button-for-the-current-status-of-PRU's)
-    * [Add support for add, subtract, multiple, divide assignment operators](https://github.com/Krishna-13-cyber/simpPRU/wiki#3-add-support-for-add,-subtract,-multiple,-divide-assignment-operators)
+    * [Add auto toggle status button for the current status of PRU](https://github.com/Krishna-13-cyber/simpPRU/wiki#2-add-auto-toggle-status-button-for-the-current-status-of-PRU)
+    * [Add support for add subtract multiple and divide assignment operators](https://github.com/Krishna-13-cyber/simpPRU/wiki#3-add-support-for-add-subtract-multiple-divide-and-assignment-operators)
     * [Add support for bitshift assignment operators and bitwise assignment AND,OR operators](https://github.com/Krishna-13-cyber/simpPRU/wiki#4)
-    * [Improved error handling by adding column number for precise error location](https://github.com/Krishna-13-cyber/simpPRU/wiki#5-add-the-column-number-for-precise-error-location)
+    * [Improved error handling by adding column number for precise error location](https://github.com/Krishna-13-cyber/simpPRU/wiki#5-improved-error-handling-by-adding-column-number-for-precise-error-location)
     * [Add support of compiler flags in simpPRU](https://github.com/Krishna-13-cyber/simpPRU/wiki#6-add-support-of-compiler-flags-in-simpPRU)
     * [Add support for conditional operators](https://github.com/Krishna-13-cyber/simpPRU/wiki#7-add-support-for-conditional-operators)
     * [Add support for unary increment and decrement operators](https://github.com/Krishna-13-cyber/simpPRU/wiki#8-add-support-for-unary-increment-and-decrement-operators)
@@ -125,7 +125,7 @@ Merged
 * This was a minor fix for the hexadecimal computations in which we have replaced strtol() function with strtoll() as long long int strtoll() gives an edge over long int strtol() as it gives range of -2^63 to 2^63 – 1 over -2^31 to 2^31 – 1.
 #### Comments
 * Before this revision the testcases for hexadecimal computations were failing with an overflow and shows different output for arm and x86.
-### 12. [Add support for quit-button feature in the simppru-console](https://github.com/VedantParanjape/simpPRU/pull/53)
+### 12. [Add quit-button feature in the simppru-console](https://github.com/VedantParanjape/simpPRU/pull/53)
 Pull Request is open as of Sept 8,2022
 #### Things Added 
 * This is a quit button feature which has been added in the simppru-console for exiting the console.
