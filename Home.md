@@ -66,7 +66,7 @@ Merged
 * The python testsuite had been added to GitHub Actions by Vedant Paranjape with updation in the build process.
 * The problem which occurred was even if there were failing testcases the build gets passed,therefore a exit code was needed to depict the failing testcases.
 ### 2. [Add auto toggle status button for the current status of PRU](https://github.com/VedantParanjape/simpPRU/pull/37)
-Pull Request is open as of Sept 8,2022
+Merged
 #### Things Added
 * This is an auto toggle button which shows the status of PRU's whether they are running or offline.
 #### Comments
@@ -87,7 +87,7 @@ Pull Request is open as of Sept 8,2022
 #### Comments
 * These are really useful in looping structures and storing values after some calculations.
 ### 5. [Improved error handling by adding column number for precise error location](https://github.com/VedantParanjape/simpPRU/pull/48)
-Pull Request is open as of Sept 8,2022
+Merged
 #### Things Added
 * This improves error handling by providing column number of the error location for precise error detection.
 * The error message is displayed in the standard console if there is an error found.
