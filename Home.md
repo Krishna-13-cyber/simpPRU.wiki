@@ -91,6 +91,7 @@ Pull Request is open as of Sept 8,2022
 #### Things Added
 * This improves error handling by providing column number of the error location for precise error detection.
 * The error message is displayed in the standard console if there is an error found.
+![](https://github.com/Krishna-13-cyber/simpPRU/blob/Documentation/docs/usage/images/column.png)
 ### 6. [Add support of compiler flags in simpPRU](https://github.com/VedantParanjape/simpPRU/pull/44)
 Pull Request is open as of Sept 8,2022
 #### Things Added
@@ -132,6 +133,7 @@ Pull Request is open as of Sept 8,2022
 #### Comments
 * Previously for exiting the console (control + C) was being used, this can be a good alternative for it.
 * This needs some more testing and will be updated soon.
+![](https://raw.githubusercontent.com/Krishna-13-cyber/simpPRU/Documentation/docs/usage/images/quit.png)
 ## Conclusion
 
 All the goals that were originally proposed have been completed to the best of my abilities (many of them have not been merged yet).I will be working on improving these things after suggestion in the upcoming weeks to make simpPRU into a more complete platform.
