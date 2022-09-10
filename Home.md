@@ -139,7 +139,7 @@ Pull Request is open as of Sept 8,2022
 
 All the goals that were originally proposed have been completed to the best of my abilities (many of them have not been merged yet).I will be working on improving these things after suggestion in the upcoming weeks to make simpPRU into a more complete platform.
 
-I am extremely grateful to my mentors Vedant, Archisman and Pratim for their constant help and support in the last two months,many thanks to Vedant (creater and maintainer of simpPRU) for providing help and reviewing the code even in his busy schedule,special thanks to Shreyas for guiding me during the initial weeks of pre-GSoC period with hardware and Deepak too for helping me with all the logistics.The journey has been quite full of learning and experience.I thank all the Beagleboard.Org members for giving me this great opportunity to work with such an evergreen and interesting community.Finally thanking our org-admins Cathy and Jason for assisting us throughout the GSoC period with all the logistics and help we needed.
+I am extremely grateful to my mentors Vedant, Archisman and Pratim for their constant help and support in the last two months,many thanks to Vedant (creater and maintainer of simpPRU) for providing help and reviewing the code even in his busy schedule,special thanks to Shreyas for guiding me during the initial weeks of pre-GSoC period with hardware and Deepak too for helping me with all the logistics.The journey has been quite full of learning and experiencing new techstack.I thank all the Beagleboard.Org members for giving me this great opportunity to work with such an evergreen and interesting community.Finally thanking our org-admins Cathy and Jason for assisting us throughout the GSoC period with all the logistics and help we needed.
 
 I am also thankful to Google for providing me the opportunity to work on this project during the summer, which helped me learn a lot and will also surely help in my career in the future.
 
@@ -152,3 +152,5 @@ There are a few things that would be nice to have in simpPRU and things I would 
 
 * Share internet between laptop and BeagleBoards: <https://gist.github.com/pdp7/d2711b5ff1fbb000240bd8337b859412>
 * Tutorial for writing a simple compiler from scratch: [Writing a simple compiler on my own](https://steemit.com/utopian-io/@drifter1/writing-a-simple-compiler-on-my-own-generating-code-for-assignments-part-1)
+* Tutorial for Flex and Bison: https://aquamentus.com/flex_bison.html
+* Tutorial for AST's: https://medium.com/basecs/leveling-up-ones-parsing-game-with-asts-d7a6fc2400ff
