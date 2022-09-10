@@ -41,6 +41,7 @@ This will make the overall language more robust and complete, which will help be
     * [Add simpPRU documentation in beagleboard docs](https://github.com/Krishna-13-cyber/simpPRU/wiki#10-add-simpPRU-documentation-in-beagleboard-docs) 
     * [Resolved a minor design bug in lexer for hexadecimal calculations](https://github.com/Krishna-13-cyber/simpPRU/wiki#11-resolved-a-minor-design-bug-in-lexer-for-hexadecimal-calculations) 
     * [Add quit-button feature in the simppru-console](https://github.com/Krishna-13-cyber/simpPRU/wiki#12-add-quit-button-feature-in-the-simppru-console)
+* [Things to be implemented in the future](https://github.com/Krishna-13-cyber/simpPRU/wiki#things-to-be-implemented-in-the-future)
 * [Conclusion](https://github.com/Krishna-13-cyber/simpPRU/wiki#conclusion)
 * [Resources](https://github.com/Krishna-13-cyber/simpPRU/wiki#resources)
 
@@ -142,6 +143,11 @@ I am extremely grateful to my mentors Vedant, Archisman and Pratim for their con
 
 I am also thankful to Google for providing me the opportunity to work on this project during the summer, which helped me learn a lot and will also surely help in my career in the future.
 
+## Things to be implemented in the future
+
+There are a few things that would be nice to have in simpPRU and things I would like to implement after GSoC:
+- support for using PWM using eCAP module: analog_write() and analog_read() functions
+- support for AI-64, Blue in simpPRU
 ## Resources
 
 * Share internet between laptop and BeagleBoards: <https://gist.github.com/pdp7/d2711b5ff1fbb000240bd8337b859412>
